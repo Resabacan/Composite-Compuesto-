@@ -1,0 +1,21 @@
+Compilación: correcta con javac.
+Ejecución:
+=== PATRÓN COMPOSITE - TENDAK 2WD ===
+
+--- MISMA OPERACIÓN SOBRE UNA HOJA ---
+  - Motor izquierdo: consumo 3.0 W
+Consumo de la hoja: 3.0 W
+
+--- MISMA OPERACIÓN SOBRE EL COMPUESTO ---
++ Sistema electrónico TendaK
+  + Conjunto de motores
+    - Motor izquierdo: consumo 3.0 W
+    - Motor derecho: consumo 3.0 W
+  - Sensor ultrasónico HC-SR04: consumo 0.5 W
+Consumo recursivo del sistema completo: 6.5 W
+
+--- PRUEBA DE AGREGAR Y QUITAR ---
+Consumo después de agregar: 6.7 W
+Consumo después de quitar: 6.5 W
+
+=== FIN DE LA DEMOSTRACIÓN ===
